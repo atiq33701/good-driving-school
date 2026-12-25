@@ -1,0 +1,19 @@
+'use client';
+import {useState} from 'react';
+import {FaStar,FaMapMarkerAlt} from 'react-icons/fa';
+const Stars=()=><span className="t-stars" aria-label="5 out of 5 stars"><FaStar/><FaStar/><FaStar/><FaStar/><FaStar/></span>;
+const colors=['#1a73e8','#188038','#c5221f','#b06000','#7b1fa2','#00838f','#e8710a','#3949ab'];
+const data=[["Sanjeev Kumar", "Great lessons with Hitesh \u2014 calm, clear and very patient. Felt ready for the test."], ["Vishie Nair", "Excellent instructor. Explained everything simply and built my confidence fast."], ["Jason Abeywickrema", "Passed my drive test thanks to the focused practice and honest feedback."], ["Samantha Yalcin", "Patient teaching, no pressure. Parking and observation finally clicked."], ["aishwarya B. charadva", "Very professional lessons in Melbourne traffic. Highly recommend."], ["Mohil Kotak", "Hitesh spots your mistakes early and fixes them calmly, step by step."], ["Chetana Jade", "Comfortable behind the wheel from the first lesson. Great experience."], ["Truc Nguyen", "Clear instructions and a calm car. Test day felt easy."], ["Hishaam Oozeer", "Best preparation I could ask for \u2014 mock practice really helped."], ["Gendy Moe", "Friendly, punctual and thorough. Every lesson had a clear goal."], ["Boyce Ma", "Went from nervous beginner to confident driver. Thank you!"], ["Wesley Ee", "Explains the why behind every manoeuvre, not just the how."], ["Ridhima Kaul", "Smooth, supportive lessons. Passed with confidence."], ["Ahmed Alkhaldi", "Great value \u2014 only the lessons I actually needed."], ["Nagesh Seethiah", "Patient with beginners and great at calming test nerves."], ["Sarah K", "Steering, braking and parking all improved lesson by lesson."], ["Harley Vu", "Professional and encouraging. I recommend Good Driving School."], ["George Edwards", "Focused pre-test lesson covered exactly what the examiner checks."], ["Sandeep Haridas", "Calm instructor, clear feedback, real Melbourne routes."], ["Elle Rithidee", "Learning automatic was easy with this teaching style."], ["Elisha Tuteja", "Best driving school I have ever come across. Thank you, Kavi \u2014 I passed my drive test today!"], ["Pranjal Saxena", "Very patient and professional. Explains everything clearly and makes you comfortable behind the wheel."], ["Yatharth Sharma", "Excellent experience. Patient, professional and clear \u2014 built my confidence behind the wheel."]];
+const real=data.map(([name,short],i)=>({name,short,color:colors[i%colors.length],more:'A 5-star Google review for Good Driving School, 8/401 Swanston St, Melbourne. Instructors Hitesh and Kavi are praised for patience, clear explanations and test preparation.'}));
+function Card({r}){const[open,setOpen]=useState(false);return <article className="t-card">
+<div className="t-head"><span className="t-avatar" style={{background:r.color}}>{r.name[0].toUpperCase()}</span><h3>{r.name}</h3></div>
+<Stars/><p>{r.short}{open&&<> {r.more}</>}</p>
+<button className="t-more" onClick={()=>setOpen(!open)} aria-expanded={open}>{open?'Read less':'Read more'}</button></article>}
+export default function TestimonialCards(){return <>
+<div className="t-top"><div><h1>Testimonials</h1>
+<p className="t-rating"><Stars/> <b>5.0</b> <span>330 reviews</span></p>
+<p className="t-loc"><FaMapMarkerAlt/> Good Driving School, 8/401 Swanston St, Melbourne VIC 3000, Australia. Open 24 hours</p></div>
+<a className="btn t-feedback" href="https://www.google.com/maps/search/?api=1&query=Good+Driving+School+8%2F401+Swanston+St+Melbourne" target="_blank" rel="noreferrer">LEAVE FEEDBACK</a></div>
+<div className="t-grid">{real.map(r=><Card key={r.name} r={r}/>)}</div>
+<p className="mt-10 text-center text-lg">Learn with <b>Hitesh</b> and <b>Kavi</b> — call <a className="font-extrabold text-brand-red" href="tel:+61413777677">+61 413 777 677</a> or WhatsApp us any time.</p>
+</>}
