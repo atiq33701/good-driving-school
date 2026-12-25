@@ -1,5 +1,5 @@
 import {ReviewStrip,InfoGrid,Faq,defaultFaq} from '../../components/RichSections';
-import {BookButton} from '../../components/Layout';import LessonsDeals from '../../components/LessonsDeals';import {FaCheck,FaChevronRight,FaWhatsapp,FaPhone} from 'react-icons/fa';
+import {BookButton} from '../../components/Layout';import LessonsDeals from '../../components/LessonsDeals';import ProductPrices from '../../components/ProductPrices';import {FaCheck,FaChevronRight,FaWhatsapp,FaPhone} from 'react-icons/fa';
 const checks=[
  <>At Good Driving School we are <b>focused on quality</b> driving instruction.</>,
  <>We only select the <b>best instructors</b> to work with us; they are professional, patient, friendly and reliable.</>,
@@ -14,7 +14,7 @@ export default function P(){return <section className="lessons-page"><div classN
 <ul className="lessons-checks">{checks.map((c,i)=><li key={i}><FaCheck className="tick-icon"/><span>{c}</span></li>)}</ul>
 <p className="lessons-rating">Rated <b>5.0</b> from <b>330 Google reviews</b> · 8/401 Swanston St, Melbourne VIC 3000 · Open 24 hours</p>
 <h2 className="lessons-pricing-h">Pricing</h2>
-<LessonsDeals/>
+<LessonsDeals/><ProductPrices/>
 <div className="lessons-text reveal">
 <h2>After Booking a Package</h2>
 <ul className="lessons-bullets">
