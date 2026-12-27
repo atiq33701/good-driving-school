@@ -1,4 +1,3 @@
-import {BookButton} from './Layout';
 export const products=[
  {title:'One hour driving lesson',price:'A$75.00',img:'/images/google/product-1-hour.webp'},
  {title:'5 one hour driving lessons',price:'A$340.00',img:'/images/google/product-5-hours.webp'},
@@ -15,6 +14,6 @@ export default function ProductPrices(){return <section className="py-14 sm:py-[
   <div className="p-6">
    <h3 className="font-condensed text-[28px] font-bold uppercase leading-tight">{p.title}</h3>
    <p className="my-2 text-[28px] font-black text-brand-red">{p.price}</p>
-   <BookButton cls="btn small">BOOK NOW</BookButton>
+   <a className="btn small" href={`https://wa.me/61450930285?text=${encodeURIComponent(`Hi Good Driving School, I would like to book: ${p.title} (${p.price}).`)}`} target="_blank" rel="noreferrer">BOOK NOW</a>
   </div>
  </div>))}</div></div></section>}

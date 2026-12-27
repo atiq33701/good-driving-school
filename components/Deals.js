@@ -27,5 +27,5 @@ export default function Deals(){const tabs=Object.keys(data);const[tab,setTab]=u
   <p className="deal-note">{d.note==='for pricing'?d.note:d.note}</p>
   <ul>{d.pts.map(pt=><li key={pt}>{pt}</li>)}</ul>
   <p className="deal-check"><BookButton cls="deal-check-link">Check here</BookButton> to make sure we service your area.</p>
-  <BookButton cls="btn buy-now">BUY NOW</BookButton></div></div>)}</div>
+  <a className="btn buy-now" href={`https://wa.me/61450930285?text=${encodeURIComponent(`Hi Good Driving School, I would like to buy: ${d.dur} ${d.name} (${d.price}).`)}`} target="_blank" rel="noreferrer">BUY NOW</a></div></div>)}</div>
  <p className="area-note"><span className="text-sm text-neutral-500">*Log book logging as per Victorian rules. Call <a href="tel:+61450930285" className="font-extrabold text-brand-red">+61 450 930 285</a> to book.</span></p></>}

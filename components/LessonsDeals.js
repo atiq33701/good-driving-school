@@ -25,5 +25,5 @@ export default function LessonsDeals(){const tabs=Object.keys(data);const[tab,se
   <p className="deal-note">{d.note}</p>
   <ul>{d.pts.map(pt=><li key={pt}>{pt}</li>)}</ul>
   <p className="deal-check"><BookButton cls="deal-check-link">Check here</BookButton> to make sure we service your area.</p>
-  <BookButton cls="btn buy-now">BUY NOW</BookButton></div></div>)}</div>
+  <a className="btn buy-now" href={`https://wa.me/61450930285?text=${encodeURIComponent(`Hi Good Driving School, I would like to buy: ${d.dur} ${d.name} - ${d.price}.`)}`} target="_blank" rel="noreferrer">BUY NOW</a></div></div>)}</div>
  <p className="lessons-price-note">Call <a href="tel:+61450930285">+61 450 930 285</a> to book. Open 24 hours, appointment required.</p></div>}
