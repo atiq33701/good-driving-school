@@ -18,6 +18,9 @@ export default function BookingTimetable({suburb=''}){
   const [calMonth,setCalMonth]=useState(()=>new Date(2026,11,1));
   const [selected,setSelected]=useState(null);
   const [flash,setFlash]=useState('');
+   const [form,setForm]=useState({name:'',phone:'',suburb:suburb,lesson:'60 Minutes Auto Lesson'});
+  const set=k=>e=>setForm({...form,[k]:e.target.value});
+  const ready=selected&&form.name.trim()&&form.phone.trim();
   const gridRef=useRef(null);
   const T=useMemo(times,[]);
   const days=useMemo(()=>DAYS.map((_,i)=>{const d=new Date(week);d.setDate(d.getDate()+i);return d}),[week]);
@@ -40,10 +43,10 @@ export default function BookingTimetable({suburb=''}){
   const cells=[...Array(startOffset).fill(null),...Array.from({length:daysIn},(_,i)=>i+1)];
   while(cells.length%7)cells.push(null);
   const prevM=MONTHS[(mo+11)%12].slice(0,3),nextM=MONTHS[(mo+1)%12].slice(0,3);
-  const waText=selected?encodeURIComponent(`Hi Good Driving School, I would like to book a lesson with Kavi on ${fmt(selected.date)} at ${selected.time} in Melbourne CBD.`):'';
+  const waText=selected?encodeURIComponent(`Hi Good Driving School, I would like to book a lesson with Kavi on ${fmt(selected.date)} at ${selected.time} in Melbourne CBD.\nName: ${form.name}\nPhone: ${form.phone}\nSuburb: ${form.suburb||'-'}\nLesson: ${form.lesson}`):'';
   return <section className="book-wrap"><div className="wrap book-layout">
     <aside className="book-side">
-      <img src="/images/google/instructor-kavi.jpg" alt="Kavi, Good Driving School instructor"/>
+      <img src="/images/google/instructor-kavi.webp" alt="Kavi, Good Driving School instructor"/>
       <p className="book-name">Kavi<br/><span>Auto</span></p>
       <p className="book-area">Melbourne CBD<br/><a href="/locations">Change</a></p>
       <button className="btn find-next" onClick={findNext}>FIND NEXT AVAILABLE TIME</button>
@@ -55,10 +58,10 @@ export default function BookingTimetable({suburb=''}){
           const d=new Date(y,mo,c),inWeek=d>=days[0]&&d<=days[6];
           return <td key={i}><button className={inWeek?'in-week':''} onClick={()=>{setWeek(monday(d))}}>{c}</button></td>})}</tr>)}</tbody></table>
       </div>
-      <p className="book-side-note"><FaPhone className="inline-icon"/> <a href="tel:+61450930285">0450 930 285</a><br/>Open 24 hours · 5.0 rated · 330 reviews</p>
+      <p className="book-side-note"><FaPhone className="mr-1.5 inline-block align-[-0.125em]"/> <a href="tel:+61450930285">0450 930 285</a><br/>Open 24 hours · 5.0 rated · 330 reviews</p>
     </aside>
-    <div className="book-main">
-      <div className="tt-head"><span className="tt-search"><FaSearch/></span><span>Book Kavi <FaChevronRight className="inline-icon"/></span><span className="tt-weeknav"><button onClick={()=>moveWeek(-1)} aria-label="Previous week"><FaChevronLeft/></button><button onClick={()=>moveWeek(1)} aria-label="Next week"><FaChevronRight/></button></span></div>
+    <div className="min-w-0">
+      <div className="tt-head"><span className="tt-search"><FaSearch/></span><span>Book Kavi <FaChevronRight className="mr-1.5 inline-block align-[-0.125em]"/></span><span className="tt-weeknav"><button onClick={()=>moveWeek(-1)} aria-label="Previous week"><FaChevronLeft/></button><button onClick={()=>moveWeek(1)} aria-label="Next week"><FaChevronRight/></button></span></div>
       <div className="tt-scroll" ref={gridRef}>
       <table className="tt">
         <thead><tr><th className="tt-time">Time<br/><small>AEDT</small></th>
@@ -85,15 +88,15 @@ export default function BookingTimetable({suburb=''}){
         <button onClick={()=>moveWeek(1)} aria-label="Next week"><FaChevronRight/></button></div>
       <div className="book-confirm">
         {selected
-          ? <p className="sel-line"><FaCheckCircle className="inline-icon"/> Selected: <b>{fmt(selected.date)} at {selected.time}</b> with Kavi (Auto), Melbourne CBD</p>
+          ? <p className="sel-line"><FaCheckCircle className="mr-1.5 inline-block align-[-0.125em]"/> Selected: <b>{fmt(selected.date)} at {selected.time}</b> with Kavi (Auto), Melbourne CBD</p>
           : <p className="sel-line">Click a blue available slot to select your lesson time.</p>}
-        <form className="book-form" onSubmit={e=>e.preventDefault()}>
-          <input placeholder="Full name" required/><input placeholder="Phone" required/>
-          <input placeholder="Suburb" defaultValue={suburb}/>
-          <select><option>60 Minutes Auto Lesson</option><option>90 Minutes Auto Lesson</option><option>120 Minutes Auto Lesson</option><option>5 x 60 Minutes Pack</option><option>10 x 60 Minutes Pack</option><option>Test Day Package</option><option>Mock Test</option></select>
-          <a className={'btn'+(selected?'':' disabled')} href={selected?`https://wa.me/61450930285?text=${waText}`:'#'} target="_blank" rel="noreferrer"><FaWhatsapp className="inline-icon"/> CONFIRM ON WHATSAPP</a>
-          <a className="btn ghost" href="tel:+61450930285"><FaPhone className="inline-icon"/> CALL 0450 930 285</a>
-        </form>
+     <form className="book-form" onSubmit={e=>e.preventDefault()}>
+  <input placeholder="Full name" required value={form.name} onChange={set('name')}/><input placeholder="Phone" required value={form.phone} onChange={set('phone')}/>
+  <input placeholder="Suburb" value={form.suburb} onChange={set('suburb')}/>
+  <select value={form.lesson} onChange={set('lesson')}><option>60 Minutes Auto Lesson</option><option>90 Minutes Auto Lesson</option><option>120 Minutes Auto Lesson</option><option>5 x 60 Minutes Pack</option><option>10 x 60 Minutes Pack</option><option>Test Day Package</option><option>Mock Test</option></select>
+  <a className={'btn'+(ready?'':' disabled')} href={ready?`https://wa.me/61450930285?text=${waText}`:'#'} target="_blank" rel="noreferrer"><FaWhatsapp className="shrink-0"/> CONFIRM ON WHATSAPP</a>
+  <a className="btn ghost" href="tel:+61450930285"><FaPhone className="shrink-0"/> CALL 0450 930 285</a>
+</form>
       </div>
     </div>
   </div></section>;

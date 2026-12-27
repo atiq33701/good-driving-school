@@ -24,7 +24,7 @@ function Col({title,bookLabel,children}){
 
 export default function P(){return <section className="section loc-section"><div className="wrap">
 <h1 className="loc-h1 reveal">Good Driving School in Melbourne and other locations</h1>
-<p className="t-rating reveal"><span className="t-stars"><Stars/></span> <b>5.0</b> <span>330 Google reviews</span></p>
+<p className="flex flex-wrap items-center gap-2.5 text-xl"><span className="inline-flex gap-0.5 text-[#ffb400]"><Stars/></span> <b>5.0</b> <span className="text-neutral-500">330 Google reviews</span></p>
 
 <div className="loc-cols">
   <Col title="MELBOURNE CBD" bookLabel="BOOK NOW">
@@ -38,18 +38,20 @@ export default function P(){return <section className="section loc-section"><div
 
 <p className="loc-note reveal"><FaMapMarkerAlt/> Appointment required · <FaWheelchair/> Wheelchair-accessible parking · <FaLaptop/> Online classes available</p>
 
-<img className="reveal" src="/images/google/locations-banner.jpg" alt="Good Driving School Melbourne CBD" style={{width:'100%',height:320,objectFit:'cover',marginTop:36,display:'block'}}/>
+<img className="mt-9 block h-60 w-full object-cover sm:h-80" src="/images/google/locations-banner.webp" alt="Good Driving School Melbourne CBD"/>
 
-<div className="loc-maps">
-  <figure>
-    <iframe title="Good Driving School, 377 Russell Street, Melbourne, Victoria 3000" loading="lazy" src="https://www.google.com/maps?q=377%20Russell%20Street%20Melbourne%20VIC%203000&output=embed"/>
-    <figcaption><a href="https://www.google.com/maps/search/?api=1&query=377+Russell+Street+Melbourne+VIC+3000" target="_blank" rel="noreferrer">Open in Google Maps</a></figcaption>
-  </figure>
-</div>
+<figure className="mx-auto mt-9 w-full max-w-4xl">
+  <iframe title="Good Driving School, 377 Russell Street, Melbourne, Victoria 3000" loading="lazy"
+   className="block h-[340px] w-full border border-neutral-300 sm:h-[420px]"
+   src="https://www.google.com/maps?q=377%20Russell%20Street%20Melbourne%20VIC%203000&output=embed"/>
+  <figcaption className="py-5 text-center">
+   <a className="text-[19px] text-brand-red hover:underline" href="https://www.google.com/maps/search/?api=1&query=377+Russell+Street+Melbourne+VIC+3000" target="_blank" rel="noreferrer">Open in Google Maps</a>
+  </figcaption>
+</figure>
 
 <p className="loc-areas-link reveal"><a href="#areas-covered">View all Areas Covered</a></p>
 
-<h2 id="areas-covered" className="reveal" style={{marginTop:44}}>Areas Covered</h2>
-<p className="sub reveal">Tap your suburb to start booking — or call <a href="tel:+61450930285" style={{color:'#e30613',fontWeight:800}}>+61 450 930 285</a> if yours isn't listed.</p>
+<h2 id="areas-covered" className="mt-11">Areas Covered</h2>
+<p className="sub reveal">Tap your suburb to start booking — or call <a href="tel:+61450930285" className="font-extrabold text-brand-red">+61 450 930 285</a> if yours isn't listed.</p>
 <div className="area-grid reveal">{areas.map(a=><a key={a} href={'/book-now?suburb='+encodeURIComponent(a)}>{a}</a>)}</div>
-</div><PhotoGallery title="Driving Lessons Around Melbourne" sub="Melbourne CBD, Carlton and nearby suburbs." images={[['/images/google/melbourne-student-1.jpg','Driving lessons near Melbourne University'],['/images/google/melbourne-student-2.jpg','Driving school student in Carlton'],['/images/google/melbourne-student-3.jpg','Driving student in Melbourne'],['/images/google/melbourne-student-4.jpg','Good Driving School student in Carlton']]}/><ReviewStrip/><Steps/><Faq items={defaultFaq}/></section>}
+</div><PhotoGallery title="Driving Lessons Around Melbourne" sub="Melbourne CBD, Carlton and nearby suburbs." images={[['/images/google/melbourne-student-1.webp','Driving lessons near Melbourne University'],['/images/google/melbourne-student-2.webp','Driving school student in Carlton'],['/images/google/melbourne-student-3.webp','Driving student in Melbourne'],['/images/google/melbourne-student-4.webp','Good Driving School student in Carlton']]}/><ReviewStrip/><Steps/><Faq items={defaultFaq}/></section>}

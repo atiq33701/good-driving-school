@@ -9,11 +9,14 @@ const reviews=[
 ];
 export default function ReviewsMarquee(){
  const loop=[...reviews,...reviews];
- return <div className="reviews-marquee reveal in" aria-label="Google reviews">
+ return <div className="reviews-marquee" aria-label="Google reviews">
   <div className="reviews-track">
-   {loop.map(([q,n],i)=><div className="card review-card" key={i} aria-hidden={i>=reviews.length}>
-    <div className="body"><p className="stars"><Stars/></p><p className="quote">“{q}”</p>
-    <p className="who">{n} <span>· Google review</span></p></div></div>)}
+   {loop.map(([q,n],i)=>(
+    <div className="w-[85vw] max-w-[380px] shrink-0 rounded-xl border-2 border-neutral-200 bg-white p-6" key={i} aria-hidden={i>=reviews.length}>
+     <p className="text-amber-500"><Stars/></p>
+     <p className="mt-3 text-[19px] leading-relaxed text-neutral-800">“{q}”</p>
+     <p className="mt-4 font-extrabold">{n} <span className="text-brand-red">· Google review</span></p>
+    </div>))}
   </div>
  </div>;
 }

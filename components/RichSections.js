@@ -1,4 +1,7 @@
+"use client";
 import Link from 'next/link';
+import {extraFaq} from './faqData';
+export {extraFaq};
 import {FaCheck,FaPhone,FaWhatsapp,FaMapMarkerAlt,FaClock,FaStar,FaCar,FaRoute,FaGraduationCap,FaShieldAlt} from 'react-icons/fa';
 const reviews=[
  ['Elisha Tuteja','Best driving school I have ever come across. Thank you, Kavi! Thanks to you, I passed my drive test today — everything I needed in one focused lesson.'],
@@ -12,14 +15,23 @@ export function ReviewStrip(){return <section className="bg-neutral-100 py-14"><
   <p className="mt-3 leading-relaxed text-neutral-700">{t}</p><p className="mt-4 font-extrabold">{n}</p></article>)}</div>
  <p className="mt-8 text-center"><Link href="/testimonials" className="font-extrabold uppercase text-brand-red underline">Read all reviews</Link></p>
 </div></section>}
-export function PhotoGallery({title,sub,images}){return <section className="section photo-gallery-section"><div className="wrap">
-<h2 className="reveal">{title}</h2>{sub&&<p className="sub reveal">{sub}</p>}
-<div className="photo-gallery">{images.map(([src,alt])=><figure className="reveal" key={src}><img src={src} alt={alt} loading="lazy"/></figure>)}</div>
+export function PhotoGallery({title,sub,images}){return <section className="py-14 sm:py-[76px]"><div className="mx-auto max-w-[1240px] px-4 sm:px-5">
+<h2 className="text-center font-condensed text-4xl font-extrabold uppercase leading-none sm:text-[52px]">{title}</h2>{sub&&<p className="mx-auto mb-10 mt-2 max-w-[680px] text-center text-[17px] leading-relaxed text-neutral-600">{sub}</p>}
+<div className="grid grid-cols-1 gap-5 min-[521px]:grid-cols-2 lg:grid-cols-4">{images.map(([src,alt])=><figure className="group m-0 overflow-hidden rounded-xl" key={src}><img src={src} alt={alt} loading="lazy" className="h-[300px] w-full object-cover transition duration-300 group-hover:scale-105 min-[521px]:h-60"/></figure>)}</div>
 </div></section>}
-export function InfoGrid({title,items}){return <section className="py-14"><div className="mx-auto max-w-6xl px-5">
+const infoImgs=['/images/google/instructor-student-2.webp','/images/google/lesson-student-3.webp','/images/google/melbourne-student-2.webp','/images/google/happy-student-1.webp','/images/google/student-licence-2.webp','/images/google/about-lesson.webp'];
+export function InfoGrid({title,items}){
+ const imgFor=(item,i)=>item[2]||infoImgs[(i+title.length)%infoImgs.length];
+ const cols=items.length>4?'sm:grid-cols-2 lg:grid-cols-3':'sm:grid-cols-2 lg:grid-cols-4';
+ return <section className="py-14"><div className="mx-auto max-w-6xl px-5">
  <h2 className="text-center font-condensed text-4xl font-extrabold uppercase">{title}</h2>
- <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{items.map(([h,t])=><div key={h} className="rounded-xl border-2 border-neutral-200 bg-white p-6 transition hover:-translate-y-1 hover:border-brand-yellow hover:shadow-lg">
-  <FaCheck className="text-2xl text-brand-red"/><h3 className="mt-3 text-xl font-extrabold">{h}</h3><p className="mt-2 leading-relaxed text-neutral-600">{t}</p></div>)}</div>
+ <div className={"mt-8 grid gap-5 "+cols}>{items.map((item,i)=>{const [h,t]=item;return (
+  <div key={h} className="rounded-xl border-2 border-neutral-200 bg-cover bg-center p-6 transition hover:-translate-y-1 hover:border-brand-yellow hover:shadow-lg"
+   style={{backgroundImage:`linear-gradient(rgba(255,255,255,.9),rgba(255,255,255,.94)),url(${imgFor(item,i)})`}}>
+   <FaCheck className="text-2xl text-brand-red"/>
+   <h3 className="mt-3 text-xl font-extrabold">{h}</h3>
+   <p className="mt-2 leading-relaxed text-neutral-600">{t}</p>
+  </div>)})}</div>
 </div></section>}
 export function Steps(){const s=[['1. Call or WhatsApp','Ring +61 450 930 285 or message us any time — open 24 hours, appointment required.'],['2. Pick your time','Choose a lesson time that suits school, work or your test date.'],['3. Learn with Kavi','Calm, clear automatic lessons: steering, braking, parking, observation and traffic.'],['4. Pass with confidence','Mock-test practice and test-day support until you hold your licence.']];
  return <section className="bg-brand-ink py-14 text-white"><div className="mx-auto max-w-6xl px-5">
@@ -29,7 +41,7 @@ export function Steps(){const s=[['1. Call or WhatsApp','Ring +61 450 930 285 or
  <a href="https://wa.me/61450930285" target="_blank" rel="noreferrer" className="rounded bg-green-600 px-6 py-3 font-extrabold uppercase"><FaWhatsapp className="mr-2 inline"/>WhatsApp</a></p>
 </div></section>}
 export function Faq({items}){return <section className="py-14"><div className="mx-auto max-w-3xl px-5">
- <h2 className="text-center font-condensed text-4xl font-extrabold uppercase">Common Questions</h2>
+ <h2 className="text-center font-condensed text-4xl font-extrabold uppercase">Frequently Asked Questions</h2>
  <div className="mt-8 space-y-4">{items.map(([q,a])=><details key={q} className="rounded-xl border-2 border-neutral-200 p-5 open:border-brand-yellow">
  <summary className="cursor-pointer font-extrabold">{q}</summary><p className="mt-2 leading-relaxed text-neutral-600">{a}</p></details>)}</div>
 </div></section>}
@@ -38,9 +50,10 @@ export function VisitCard(){return <section className="bg-brand-yellow py-12"><d
  <div><FaClock className="mx-auto text-3xl"/><p className="mt-2 font-extrabold">Open 24 Hours</p><p>Every day, appointment required</p></div>
  <div><FaCar className="mx-auto text-3xl"/><p className="mt-2 font-extrabold">Automatic Lessons</p><p>Beginners to test-ready, online classes available</p></div>
 </div></section>}
+
 export const defaultFaq=[
  ['Where are you located?','377 Russell Street, Melbourne, Victoria 3000 — near RMIT University, Melbourne Central and State Library Victoria.'],
  ['What lessons do you offer?','Automatic driving lessons for beginners and experienced learners: smooth acceleration, braking, steering, parking, observation and navigating Melbourne traffic.'],
  ['How do I book?','Call or WhatsApp +61 450 930 285, or use the Book Now timetable. We are open 24 hours and appointments are required.'],
- ['Do you help with the drive test?','Yes — focused pre-test lessons, mock tests and test-day packages with our instructor car. Students regularly pass after learning with Kavi.']];
+ ['Do you help with the drive test?','Yes — focused pre-test lessons, mock tests and test-day packages with our instructor car. Students regularly pass after learning with Kavi.'],...extraFaq];
 export {FaRoute,FaGraduationCap,FaShieldAlt};
