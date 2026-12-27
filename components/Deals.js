@@ -4,16 +4,16 @@ import {useState} from 'react';import {BookButton} from './Layout';import {FaChe
 const data={
  'Auto Lessons':[
   {dur:'60 Minutes',name:'Auto Lesson',price:'A$75',note:'One hour driving lesson — A$75.00',tag:'',pts:['Smooth acceleration & braking','Steering, parking & observation','90 & 120 minute options available','Pickup in Melbourne CBD area']},
-  {dur:'5 x 60 Minutes',name:'Auto Lesson Pack',price:'A$335',note:'5 one hour driving lessons — A$335.00',tag:'Most Popular',pts:['Build skills lesson by lesson','Same patient instructor','Flexible appointment times','Great for beginners']},
-  {dur:'10 x 60 Minutes',name:'Auto Lesson Pack',price:'A$640',note:'10 one hour driving lessons — A$640.00',tag:'Best Value',pts:['Biggest savings per lesson','Full test preparation','Confidence in real traffic','Pay as you go available']}],
+  {dur:'5 x 60 Minutes',name:'Auto Lesson Pack',price:'A$340',note:'5 one hour driving lessons — A$340.00',tag:'Most Popular',pts:['Build skills lesson by lesson','Same patient instructor','Flexible appointment times','Great for beginners']},
+  {dur:'10 x 60 Minutes',name:'Auto Lesson Pack',price:'A$650',note:'10 one hour driving lessons — A$650.00',tag:'Best Value',pts:['Biggest savings per lesson','Full test preparation','Confidence in real traffic','Pay as you go available']}],
  'Log Book':[
   {dur:'Log Book',name:'Hours That Count',price:'3 hrs',note:'logged per lesson*',tag:'',pts:['Professional instruction','Structured lesson plan','Skills signed off properly','Ask us how logging works']},
-  {dur:'5 Lessons',name:'Log Book Pack',price:'A$335',note:'5 one hour driving lessons — A$335.00',tag:'Most Popular',pts:['Steady weekly progress','Parking & manoeuvres','Road awareness coaching','Flexible scheduling']},
-  {dur:'10 Lessons',name:'Log Book Pack',price:'A$640',note:'10 one hour driving lessons — A$640.00',tag:'Best Value',pts:['Maximum log book progress','Test-ready skills','Mock test practice','Confidence guaranteed approach']}],
+  {dur:'5 Lessons',name:'Log Book Pack',price:'A$340',note:'5 one hour driving lessons — A$340.00',tag:'Most Popular',pts:['Steady weekly progress','Parking & manoeuvres','Road awareness coaching','Flexible scheduling']},
+  {dur:'10 Lessons',name:'Log Book Pack',price:'A$650',note:'10 one hour driving lessons — A$650.00',tag:'Best Value',pts:['Maximum log book progress','Test-ready skills','Mock test practice','Confidence guaranteed approach']}],
  'Manual Lessons':[
   {dur:'60 Minutes',name:'Manual Lesson',price:'A$75',note:'One hour driving lesson — A$75.00',tag:'',pts:['Clutch control made simple','Smooth gear changes','Hill starts & parking','Patient step-by-step coaching']},
-  {dur:'5 x 60 Minutes',name:'Manual Lesson Pack',price:'A$335',note:'5 one hour driving lessons — A$335.00',tag:'Most Popular',pts:['Master the clutch fast','City & freeway driving','Same instructor each time','Flexible appointments']},
-  {dur:'10 x 60 Minutes',name:'Manual Lesson Pack',price:'A$640',note:'10 one hour driving lessons — A$640.00',tag:'Best Value',pts:['Full manual confidence','Test preparation included','Real traffic experience','Best per-lesson rate']}],
+  {dur:'5 x 60 Minutes',name:'Manual Lesson Pack',price:'A$340',note:'5 one hour driving lessons — A$340.00',tag:'Most Popular',pts:['Master the clutch fast','City & freeway driving','Same instructor each time','Flexible appointments']},
+  {dur:'10 x 60 Minutes',name:'Manual Lesson Pack',price:'A$650',note:'10 one hour driving lessons — A$650.00',tag:'Best Value',pts:['Full manual confidence','Test preparation included','Real traffic experience','Best per-lesson rate']}],
  'Test Day':[
   {dur:'Test Car + 60 Min',name:'Pre-Test Lesson',price:'A$75',note:'One hour driving lesson — A$75.00',tag:'',pts:['60 minute refresher lesson','Use our car for your test','Pickup & drop-off options','Calm, supportive coaching']},
   {dur:'Test Car + 90 Min',name:'Pre-Test Lesson',price:'A$230',note:'Test plus one hour driving lesson — A$230.00',tag:'Most Popular',pts:['Extra practice before test','Same car you practise in','Final skills check','Arrive relaxed & ready']},
@@ -28,4 +28,4 @@ export default function Deals(){const tabs=Object.keys(data);const[tab,setTab]=u
   <ul>{d.pts.map(pt=><li key={pt}>{pt}</li>)}</ul>
   <p className="deal-check"><BookButton cls="deal-check-link">Check here</BookButton> to make sure we service your area.</p>
   <BookButton cls="btn buy-now">BUY NOW</BookButton></div></div>)}</div>
- <p className="area-note"><span style={{color:'#777',fontSize:14}}>*Log book logging as per Victorian rules. Call <a href="tel:+61413777677" style={{color:'#e30613',fontWeight:800}}>+61 413 777 677</a> to book.</span></p></>}
+ <p className="area-note"><span style={{color:'#777',fontSize:14}}>*Log book logging as per Victorian rules. Call <a href="tel:+61450930285" style={{color:'#e30613',fontWeight:800}}>+61 450 930 285</a> to book.</span></p></>}

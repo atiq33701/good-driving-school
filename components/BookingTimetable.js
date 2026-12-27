@@ -43,7 +43,7 @@ export default function BookingTimetable({suburb=''}){
   const waText=selected?encodeURIComponent(`Hi Good Driving School, I would like to book a lesson with Kavi on ${fmt(selected.date)} at ${selected.time} in Melbourne CBD.`):'';
   return <section className="book-wrap"><div className="wrap book-layout">
     <aside className="book-side">
-      <img src="/images/1st.jpg" alt="Kavi, Good Driving School instructor"/>
+      <img src="/images/google/instructor-kavi.jpg" alt="Kavi, Good Driving School instructor"/>
       <p className="book-name">Kavi<br/><span>Auto</span></p>
       <p className="book-area">Melbourne CBD<br/><a href="/locations">Change</a></p>
       <button className="btn find-next" onClick={findNext}>FIND NEXT AVAILABLE TIME</button>
@@ -55,7 +55,7 @@ export default function BookingTimetable({suburb=''}){
           const d=new Date(y,mo,c),inWeek=d>=days[0]&&d<=days[6];
           return <td key={i}><button className={inWeek?'in-week':''} onClick={()=>{setWeek(monday(d))}}>{c}</button></td>})}</tr>)}</tbody></table>
       </div>
-      <p className="book-side-note"><FaPhone className="inline-icon"/> <a href="tel:+61413777677">0413 777 677</a><br/>Open 24 hours · 5.0 rated · 330 reviews</p>
+      <p className="book-side-note"><FaPhone className="inline-icon"/> <a href="tel:+61450930285">0450 930 285</a><br/>Open 24 hours · 5.0 rated · 330 reviews</p>
     </aside>
     <div className="book-main">
       <div className="tt-head"><span className="tt-search"><FaSearch/></span><span>Book Kavi <FaChevronRight className="inline-icon"/></span><span className="tt-weeknav"><button onClick={()=>moveWeek(-1)} aria-label="Previous week"><FaChevronLeft/></button><button onClick={()=>moveWeek(1)} aria-label="Next week"><FaChevronRight/></button></span></div>
@@ -70,7 +70,7 @@ export default function BookingTimetable({suburb=''}){
             if(ti===0)return <td key={di} rowSpan={4} id={'slot-'+di+'-0'}
               className={'tt-avail tt-block'+(selected&&key(selected.date,selected.time)===key(d,'6:00AM')?' sel':'')+(flash==='slot-'+di+'-0'?' flash':'')}
               onClick={()=>pick(d,'6:00AM')} title="Available - click to select">
-              <a href="tel:+61413777677" onClick={e=>e.stopPropagation()}>0413777677</a><br/>Book Online<br/>24/7</td>;
+              <a href="tel:+61450930285" onClick={e=>e.stopPropagation()}>0450930285</a><br/>Book Online<br/>24/7</td>;
             const av=isAvail(di,ti),id='slot-'+di+'-'+ti;
             return av
               ? <td key={di} id={id} className={'tt-avail'+(selected&&key(selected.date,selected.time)===key(d,t)?' sel':'')+(flash===id?' flash':'')} onClick={()=>pick(d,t)} title="Available - click to select">Available</td>
@@ -91,8 +91,8 @@ export default function BookingTimetable({suburb=''}){
           <input placeholder="Full name" required/><input placeholder="Phone" required/>
           <input placeholder="Suburb" defaultValue={suburb}/>
           <select><option>60 Minutes Auto Lesson</option><option>90 Minutes Auto Lesson</option><option>120 Minutes Auto Lesson</option><option>5 x 60 Minutes Pack</option><option>10 x 60 Minutes Pack</option><option>Test Day Package</option><option>Mock Test</option></select>
-          <a className={'btn'+(selected?'':' disabled')} href={selected?`https://wa.me/61413777677?text=${waText}`:'#'} target="_blank" rel="noreferrer"><FaWhatsapp className="inline-icon"/> CONFIRM ON WHATSAPP</a>
-          <a className="btn ghost" href="tel:+61413777677"><FaPhone className="inline-icon"/> CALL 0413 777 677</a>
+          <a className={'btn'+(selected?'':' disabled')} href={selected?`https://wa.me/61450930285?text=${waText}`:'#'} target="_blank" rel="noreferrer"><FaWhatsapp className="inline-icon"/> CONFIRM ON WHATSAPP</a>
+          <a className="btn ghost" href="tel:+61450930285"><FaPhone className="inline-icon"/> CALL 0450 930 285</a>
         </form>
       </div>
     </div>

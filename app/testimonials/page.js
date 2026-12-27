@@ -1,4 +1,4 @@
-import {Steps,Faq,defaultFaq,VisitCard} from '../../components/RichSections';
+import {Steps,Faq,defaultFaq,VisitCard,PhotoGallery} from '../../components/RichSections';
 import TestimonialCards from '../../components/TestimonialCards';
-export const metadata={title:'Testimonials | Good Driving School Melbourne',description:'5.0 rated from 330 Google reviews. Good Driving School, 8/401 Swanston St Melbourne. Call 0413 777 677.'};
-export default function P(){return <><section className="section t-section"><div className="wrap"><TestimonialCards/></div></section><Steps/><VisitCard/><Faq items={defaultFaq}/></>}
+export const metadata={title:'Testimonials | Good Driving School Melbourne',description:'5.0 rated from 330 Google reviews. Good Driving School, 377 Russell Street, Melbourne, Victoria 3000. Call 0450 930 285.'};
+export default function P(){return <><section className="section t-section"><div className="wrap"><TestimonialCards/></div></section><PhotoGallery title="Happy Good Driving School Students" sub="Real students, real Melbourne lessons." images={[['/images/google/happy-student-1.jpg','Happy Good Driving School student in Melbourne'],['/images/google/happy-student-2.jpg','Student after a driving lesson in Melbourne'],['/images/google/happy-student-3.jpg','Good Driving School instructor and student']]}/><Steps/><VisitCard/><Faq items={defaultFaq}/></>}

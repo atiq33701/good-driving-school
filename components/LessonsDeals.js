@@ -3,19 +3,19 @@ import {useState} from 'react';import {BookButton} from './Layout';import {GiSte
 const data={
  'AUTO LESSONS':[
   {price:'A$75',dur:'Single Lesson',name:'(3 Logbook Hours)',note:'Get your logbook hours in less time with professional lessons in Melbourne.',pts:['Full 60 minute lesson','90 & 120 minute options','Pickup & drop-off options']},
-  {price:'A$335',dur:'10 Hours AUTO',name:'(Best Value Pack)',tag:'MOST POPULAR',note:'The best-value way to build real confidence with a patient instructor.',pts:['10 x 60 minute lessons','Same instructor each time','Full test preparation']},
-  {price:'A$335',dur:'5 Hours AUTO',name:'(Starter Pack)',note:'Start small and assess your skill set. We help drivers of all skill levels.',pts:['5 x 60 minute lessons','Flexible appointment times','Great for beginners']}],
+  {price:'A$650',dur:'10 Hours AUTO',name:'(Best Value Pack)',tag:'MOST POPULAR',note:'The best-value way to build real confidence with a patient instructor.',pts:['10 x 60 minute lessons','Same instructor each time','Full test preparation']},
+  {price:'A$340',dur:'5 Hours AUTO',name:'(Starter Pack)',note:'Start small and assess your skill set. We help drivers of all skill levels.',pts:['5 x 60 minute lessons','Flexible appointment times','Great for beginners']}],
  'K2D':[
   {price:'Ask',dur:'Keys2Drive',name:'(Check Eligibility)',note:'Ask us about Keys2Drive and whether a free lesson is available for you.',pts:['Learner + supervisor session','Call to check eligibility','Melbourne CBD based']},
-  {price:'Free*',dur:'First Lesson',name:'(If Eligible)',tag:'MOST POPULAR',note:'*Subject to program availability and eligibility. Call +61 413 777 677 to confirm.',pts:['60 minute structured lesson','Supervisor coaching tips','Logbook guidance']},
+  {price:'Free*',dur:'First Lesson',name:'(If Eligible)',tag:'MOST POPULAR',note:'*Subject to program availability and eligibility. Call +61 450 930 285 to confirm.',pts:['60 minute structured lesson','Supervisor coaching tips','Logbook guidance']},
   {price:'A$75',dur:'After K2D',name:'(Keep Progressing)',note:'Continue with regular automatic lessons and steady weekly progress.',pts:['Lesson packs available','Parking & manoeuvres','Mock test practice']}],
  'MANUAL LESSONS':[
   {price:'A$75',dur:'Single Lesson',name:'(Manual)',note:'Clutch control, gear changes and hill starts made simple, step by step.',pts:['Full 60 minute lesson','Patient coaching','Pickup & drop-off options']},
-  {price:'A$335',dur:'10 Hours MANUAL',name:'(Best Value Pack)',tag:'MOST POPULAR',note:'Master manual driving properly, from first stall to test-ready.',pts:['10 x 60 minute lessons','City & freeway driving','Full test preparation']},
-  {price:'A$335',dur:'5 Hours MANUAL',name:'(Starter Pack)',note:'Build clutch confidence fast with structured, calm instruction.',pts:['5 x 60 minute lessons','Same instructor each time','Flexible appointments']}],
+  {price:'A$650',dur:'10 Hours MANUAL',name:'(Best Value Pack)',tag:'MOST POPULAR',note:'Master manual driving properly, from first stall to test-ready.',pts:['10 x 60 minute lessons','City & freeway driving','Full test preparation']},
+  {price:'A$340',dur:'5 Hours MANUAL',name:'(Starter Pack)',note:'Build clutch confidence fast with structured, calm instruction.',pts:['5 x 60 minute lessons','Same instructor each time','Flexible appointments']}],
  'SPECIALS':[
-  {price:'A$640',dur:'10 one hour lessons',name:'(Auto or Manual)',note:'Our biggest per-lesson saving for learners who practise weekly.',pts:['Save on every lesson','Pay-as-you-go options','Test preparation included']},
-  {price:'A$335',dur:'5 one hour lessons',name:'(Auto or Manual)',tag:'MOST POPULAR',note:'A popular starter pack to assess skills and build confidence.',pts:['Save vs single lessons','Flexible scheduling','Same patient instructor']},
+  {price:'A$650',dur:'10 one hour lessons',name:'(Auto or Manual)',note:'Our biggest per-lesson saving for learners who practise weekly.',pts:['Save on every lesson','Pay-as-you-go options','Test preparation included']},
+  {price:'A$340',dur:'5 one hour lessons',name:'(Auto or Manual)',tag:'MOST POPULAR',note:'A popular starter pack to assess skills and build confidence.',pts:['Save vs single lessons','Flexible scheduling','Same patient instructor']},
   {price:'A$230',dur:'Test plus one hour',name:'(Driving Lesson)',note:'Test plus one hour driving lesson — A$230.00.',pts:['Pre-test lesson','Use our car for test','Book by phone or WhatsApp']} ]};
 export default function LessonsDeals(){const tabs=Object.keys(data);const[tab,setTab]=useState(tabs[0]);
  return <div className="lessons-pricing"><div className="tabs lessons-tabs">{tabs.map(t=><button key={t} className={'tab'+(t===tab?' on':'')} onClick={()=>setTab(t)}>{t===tab&&<span className="tab-wheel"><GiSteeringWheel/></span>}{t}</button>)}</div>
@@ -26,4 +26,4 @@ export default function LessonsDeals(){const tabs=Object.keys(data);const[tab,se
   <ul>{d.pts.map(pt=><li key={pt}>{pt}</li>)}</ul>
   <p className="deal-check"><BookButton cls="deal-check-link">Check here</BookButton> to make sure we service your area.</p>
   <BookButton cls="btn buy-now">BUY NOW</BookButton></div></div>)}</div>
- <p className="lessons-price-note">Call <a href="tel:+61413777677">+61 413 777 677</a> to book. Open 24 hours, appointment required.</p></div>}
+ <p className="lessons-price-note">Call <a href="tel:+61450930285">+61 450 930 285</a> to book. Open 24 hours, appointment required.</p></div>}
