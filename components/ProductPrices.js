@@ -1,9 +1,9 @@
 export const products=[
  {title:'One hour driving lesson',price:'A$75.00',img:'/images/google/product-1-hour.webp'},
- {title:'5 one hour driving lessons',price:'A$340.00',img:'/images/google/product-5-hours.webp'},
- {title:'10 one hour driving lessons',price:'A$650.00',img:'/images/google/product-10-hours.webp'},
- {title:'15 one hour driving lessons',price:'A$945.00',img:'/images/google/product-15-hours.webp'},
- {title:'20 one hour driving lessons',price:'A$1,160.00',img:'/images/google/product-20-hours.webp'},
+ {title:'5 hour driving lessons',price:'A$340.00',img:'/images/google/product-5-hours.webp'},
+ {title:'10 hour driving lessons',price:'A$650.00',img:'/images/google/product-10-hours.webp'},
+ {title:'15 hour driving lessons',price:'A$945.00',img:'/images/google/product-15-hours.webp'},
+ {title:'20 hour driving lessons',price:'A$1,200.00',img:'/images/google/product-20-hours.webp'},
  {title:'Test plus one hour driving lesson',price:'A$230.00',img:'/images/google/product-test-plus.webp'}];
 export default function ProductPrices(){return <section className="py-14 sm:py-[76px]"><div className="mx-auto max-w-[1240px] px-4 sm:px-5">
 <h2 className="text-center font-condensed text-4xl font-extrabold uppercase leading-none sm:text-[52px]">Lesson Prices</h2>

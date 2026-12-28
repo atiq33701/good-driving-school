@@ -1,5 +1,5 @@
 export const extraFaq=[
- ['How much does one driving lesson cost?','One hour is A$75. Packs: 5 lessons A$340, 10 lessons A$650, 15 lessons A$945 and 20 lessons A$1,160. Test plus one hour lesson is A$230.'],
+ ['How much does one driving lesson cost?','One hour is A$75. Packs: 5 lessons A$340, 10 lessons A$650, 15 lessons A$945 and 20 lessons A$1,200. Test plus one hour lesson is A$230.'],
  ['How long is each lesson?','Standard lessons are 60 minutes. Longer 90 and 120 minute options are available — call 0450930285 to arrange.'],
  ['Do you teach complete beginners?','Yes. Beginners are welcome; lessons start calmly with basic vehicle control and build up at your pace.'],
  ['Do you offer automatic and manual lessons?','Automatic lessons are our main focus, with manual options shown on our Lessons page. Call or WhatsApp 0450930285 to confirm availability for your preferred time.'],
@@ -16,4 +16,4 @@ export const extraFaq=[
  ['How do I book or change a lesson?','Call or WhatsApp 0450930285, or use the Book Now page. If you need to change a time, contact us as soon as possible.'],
  ['Will I have the same instructor each time?','We aim to keep you with the same patient instructor where possible, especially on lesson packs.'],
  ['What will I learn in my lessons?','Smooth acceleration and braking, steering, parking, mirror and head checks, hazard awareness, navigating Melbourne traffic and test-day skills.'],
- ['How do I pay and are packages cheaper?','Packages lower the per-lesson price: A$75 for one hour, down to A$58 per lesson on the 20-lesson pack at A$1,160. Ask about payment options when you book on 0450930285.']];
+ ['How do I pay and are packages cheaper?','Packages lower the per-lesson price: A$75 for one hour, down to A$60 per lesson on the 20-lesson pack at A$1,200. Ask about payment options when you book on 0450930285.']];
