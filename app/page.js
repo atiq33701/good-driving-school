@@ -38,7 +38,7 @@ export default function Home(){return <>
 <section className="section get-ready"><div className="wrap">
 <div className="get-ready-grid reveal"><div>
 <h2 className="left">Get Ready For Your Driving Test</h2>
-<p>Take your pick from professional automatic driving lessons in Melbourne, with manual and test-day options available on request. Whether you are a first-time learner or an international licence holder, patient and supportive instruction helps you master vehicle control, parking, observation and road awareness.</p>
+<p>Take your pick from professional automatic driving lessons in Melbourne, with test-day options available on request. Whether you are a first-time learner or an international licence holder, patient and supportive instruction helps you master vehicle control, parking, observation and road awareness.</p>
 <p className="get-ready-links"><span className="mock-link"><FaRoute className="mr-1.5 inline-block align-[-0.125em]"/> Mock Road Test</span><span className="car-link"><FaCar className="mr-1.5 inline-block align-[-0.125em]"/> Use Our Car</span></p>
 <p>Flexible appointment times — open 24 hours, appointment required — friendly instruction and a 5.0-star record from 330 Google reviews. To book, call or WhatsApp <a href="tel:+61450930285" className="font-extrabold text-brand-red">+61 450 930 285</a>.</p>
 </div><img src="/images/google/lesson-car.webp" alt="Good Driving School lesson car in Melbourne"/></div>

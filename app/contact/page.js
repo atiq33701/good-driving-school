@@ -10,6 +10,6 @@ export default function P(){return <><PageHero title="Enquiry" sub="We reply fas
 <p><FaGlobe className="mr-1.5 inline-block align-[-0.125em]"/> gooddrivingschool.com.au<br/><span className="stars"><Stars/></span> 5.0 · 330 reviews</p></div></div>
 <form className="form m-0 max-w-none">
 <label>Name</label><input required/><label>Email</label><input type="email" required/><label>Phone</label><input required/><label>Suburb</label><input/>
-<label>Subject</label><select><option>General Enquiry</option><option>Automatic Lessons</option><option>Manual Lessons</option><option>Test Day Package</option><option>Gift Vouchers</option><option>Reschedule / Cancel</option></select>
+<label>Subject</label><select><option>General Enquiry</option><option>Automatic Lessons</option><option>Test Day Package</option><option>Gift Vouchers</option><option>Reschedule / Cancel</option></select>
 <label>Enquiry</label><textarea rows="4"></textarea><button className="btn w-full">SEND</button></form>
 </div></div></section><VisitCard/><Steps/><ReviewStrip/><Faq items={defaultFaq}/></>}
