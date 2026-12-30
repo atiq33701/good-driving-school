@@ -16,7 +16,7 @@ const siteSchema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'DrivingSchool',
+      '@type': ['LocalBusiness','EducationalOrganization'],
       '@id': `${siteUrl}#business`,
       name: 'Good Driving School',
       url: siteUrl,
