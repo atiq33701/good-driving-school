@@ -10,7 +10,7 @@ export default function ProductPrices(){return <section className="py-14 sm:py-[
 <p className="mx-auto mb-10 mt-2 max-w-[680px] text-center text-[17px] leading-relaxed text-neutral-600">Current lesson package prices.</p>
 <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{products.map(p=>(
  <div className="overflow-hidden rounded-xl border-2 border-neutral-200 bg-white transition duration-300 hover:-translate-y-2 hover:border-brand-ink hover:shadow-[0_18px_34px_rgba(0,0,0,0.15)]" key={p.title}>
-  <img src={p.img} alt={p.title} className="block h-[220px] w-full object-cover"/>
+  <img loading="lazy" decoding="async" src={p.img} alt={p.title} className="block h-[220px] w-full object-cover"/>
   <div className="p-6">
    <h3 className="font-condensed text-[28px] font-bold uppercase leading-tight">{p.title}</h3>
    <p className="my-2 text-[28px] font-black text-brand-red">{p.price}</p>

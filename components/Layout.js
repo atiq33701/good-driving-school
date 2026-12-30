@@ -35,7 +35,7 @@ export default function Shell({children}){const[menu,setMenu]=useState(false);co
    <a className="footer-box-wrap" href="mailto:info@gooddrivingschool.com.au"><span className="footer-box"><FaEnvelope/></span><span className="footer-red">INFO@GOODDRIVINGSCHOOL.COM.AU</span></a>
    <Link className="footer-box-wrap" href="/testimonials"><span className="footer-box"><FaStar/></span><span className="footer-red">READ REVIEWS</span></Link>
   </div>
-  <p className="footer-meta"><FaMapMarkerAlt className="mr-1.5 inline-block align-[-0.125em]"/> 377 Russell Street, Melbourne, Victoria 3000 · <Stars/> 5.0 · 330 Google reviews · <FaClock className="mr-1.5 inline-block align-[-0.125em]"/> Open 24 hours · <a href="https://wa.me/61450930285" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5"><FaWhatsapp className="shrink-0"/> WhatsApp +61 450 930 285</a></p>
+  <p className="footer-meta"><FaMapMarkerAlt className="mr-1.5 inline-block align-[-0.125em]"/> 377 Russell Street, Melbourne, Victoria 3000 · <Stars/> 5.0 · 333 Google reviews · <FaClock className="mr-1.5 inline-block align-[-0.125em]"/> Open 24 hours · <a href="https://wa.me/61450930285" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5"><FaWhatsapp className="shrink-0"/> WhatsApp +61 450 930 285</a></p>
   <div className="copy">All rights reserved Good Driving School, Melbourne</div>
  </footer>
  <button className="fixed bottom-3 right-3 z-[61] flex h-[54px] w-[54px] cursor-pointer items-center justify-center rounded-full border-0 bg-[#7a7f87] text-[22px] text-white shadow-[0_8px_22px_rgba(0,0,0,.3)] sm:bottom-[18px] sm:right-[18px]" aria-label="Back to top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}><FaChevronUp/></button>

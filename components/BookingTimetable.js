@@ -46,7 +46,7 @@ export default function BookingTimetable({suburb=''}){
   const waText=selected?encodeURIComponent(`Hi Good Driving School, I would like to book a lesson with Kavi on ${fmt(selected.date)} at ${selected.time} in Melbourne CBD.\nName: ${form.name}\nPhone: ${form.phone}\nSuburb: ${form.suburb||'-'}\nLesson: ${form.lesson}`):'';
   return <section className="book-wrap"><div className="wrap book-layout">
     <aside className="book-side">
-      <img src="/images/google/instructor-kavi.webp" alt="Kavi, Good Driving School instructor"/>
+      <img loading="lazy" decoding="async" src="/images/google/instructor-kavi.webp" alt="Kavi, Good Driving School instructor"/>
       <p className="book-name">Kavi<br/><span>Auto</span></p>
       <p className="book-area">Melbourne CBD<br/><a href="/locations">Change</a></p>
       <button className="btn find-next" onClick={findNext}>FIND NEXT AVAILABLE TIME</button>
@@ -58,7 +58,7 @@ export default function BookingTimetable({suburb=''}){
           const d=new Date(y,mo,c),inWeek=d>=days[0]&&d<=days[6];
           return <td key={i}><button className={inWeek?'in-week':''} onClick={()=>{setWeek(monday(d))}}>{c}</button></td>})}</tr>)}</tbody></table>
       </div>
-      <p className="book-side-note"><FaPhone className="mr-1.5 inline-block align-[-0.125em]"/> <a href="tel:+61450930285">0450 930 285</a><br/>Open 24 hours · 5.0 rated · 330 reviews</p>
+      <p className="book-side-note"><FaPhone className="mr-1.5 inline-block align-[-0.125em]"/> <a href="tel:+61450930285">0450 930 285</a><br/>Open 24 hours · 5.0 rated · 333 reviews</p>
     </aside>
     <div className="min-w-0">
       <div className="tt-head"><span className="tt-search"><FaSearch/></span><span>Book Kavi <FaChevronRight className="mr-1.5 inline-block align-[-0.125em]"/></span><span className="tt-weeknav"><button onClick={()=>moveWeek(-1)} aria-label="Previous week"><FaChevronLeft/></button><button onClick={()=>moveWeek(1)} aria-label="Next week"><FaChevronRight/></button></span></div>

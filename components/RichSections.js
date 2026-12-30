@@ -8,7 +8,7 @@ const reviews=[
  ['Pranjal Saxena','Very patient and professional instructor who explains everything clearly and makes you feel comfortable behind the wheel.'],
  ['Yatharth Sharma','Excellent experience learning with Kavi. Patient, professional and clear — it helped build my confidence behind the wheel.']];
 export function ReviewStrip(){return <section className="bg-neutral-100 py-14"><div className="mx-auto max-w-6xl px-5">
- <h2 className="text-center font-condensed text-4xl font-extrabold uppercase">Rated 5.0 From 330 Google Reviews</h2>
+ <h2 className="text-center font-condensed text-4xl font-extrabold uppercase">Rated 5.0 From 333 Google Reviews</h2>
  <p className="mt-2 text-center text-neutral-600">Real words from Good Driving School students in Melbourne.</p>
  <div className="mt-8 grid gap-5 md:grid-cols-3">{reviews.map(([n,t])=><article key={n} className="rounded-xl bg-white p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl">
   <div className="flex gap-1 text-yellow-500">{[0,1,2,3,4].map(i=><FaStar key={i}/>)}</div>
@@ -17,7 +17,7 @@ export function ReviewStrip(){return <section className="bg-neutral-100 py-14"><
 </div></section>}
 export function PhotoGallery({title,sub,images}){return <section className="py-14 sm:py-[76px]"><div className="mx-auto max-w-[1240px] px-4 sm:px-5">
 <h2 className="text-center font-condensed text-4xl font-extrabold uppercase leading-none sm:text-[52px]">{title}</h2>{sub&&<p className="mx-auto mb-10 mt-2 max-w-[680px] text-center text-[17px] leading-relaxed text-neutral-600">{sub}</p>}
-<div className="grid grid-cols-1 gap-5 min-[521px]:grid-cols-2 lg:grid-cols-4">{images.map(([src,alt])=><figure className="group m-0 overflow-hidden rounded-xl" key={src}><img src={src} alt={alt} loading="lazy" className="h-[300px] w-full object-cover transition duration-300 group-hover:scale-105 min-[521px]:h-60"/></figure>)}</div>
+<div className="grid grid-cols-1 gap-5 min-[521px]:grid-cols-2 lg:grid-cols-4">{images.map(([src,alt])=><figure className="group m-0 overflow-hidden rounded-xl" key={src}><img loading="lazy" decoding="async" src={src} alt={alt} loading="lazy" className="h-[300px] w-full object-cover transition duration-300 group-hover:scale-105 min-[521px]:h-60"/></figure>)}</div>
 </div></section>}
 const infoImgs=['/images/google/instructor-student-2.webp','/images/google/lesson-student-3.webp','/images/google/melbourne-student-2.webp','/images/google/happy-student-1.webp','/images/google/student-licence-2.webp','/images/google/about-lesson.webp'];
 export function InfoGrid({title,items}){

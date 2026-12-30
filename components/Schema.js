@@ -36,11 +36,12 @@ const siteSchema = {
         longitude: 144.965317,
       },
       areaServed: { '@type': 'City', name: 'Melbourne' },
+      openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], opens: '00:00', closes: '23:59' },
       makesOffer: offers,
       aggregateRating: {
         '@type': 'AggregateRating',
         ratingValue: '5.0',
-        reviewCount: 330,
+        reviewCount: 333,
         bestRating: '5',
         worstRating: '1',
       },

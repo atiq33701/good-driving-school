@@ -19,7 +19,7 @@ export default function TestimonialCards(){return <>
 <div className="mb-10 flex flex-wrap items-start justify-between gap-6">
  <div>
   <h1 className="font-condensed text-5xl font-extrabold uppercase leading-none sm:text-6xl">Testimonials</h1>
-  <p className="mt-3 flex flex-wrap items-center gap-2"><Stars/> <b>5.0</b> <span className="text-neutral-600">330 reviews</span></p>
+  <p className="mt-3 flex flex-wrap items-center gap-2"><Stars/> <b>5.0</b> <span className="text-neutral-600">333 reviews</span></p>
   <p className="mt-2 text-neutral-600"><FaMapMarkerAlt className="mr-1 inline text-brand-red"/>Good Driving School, 377 Russell Street, Melbourne, Victoria 3000. Open 24 hours</p>
  </div>
  <a className="btn" href="https://www.google.com/maps/search/?api=1&query=377+Russell+Street+Melbourne+VIC+3000" target="_blank" rel="noreferrer">LEAVE FEEDBACK</a>

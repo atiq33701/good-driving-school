@@ -1,4 +1,4 @@
 import {ReviewStrip,Steps,Faq,defaultFaq} from '../../components/RichSections';
 import BookingTimetable from '../../components/BookingTimetable';
 export const metadata={title:'Book Kavi | Good Driving School Melbourne',description:'Book automatic driving lessons with Kavi in Melbourne CBD. Call 0450 930 285, open 24 hours.'};
-export default function P({searchParams}){return <><BookingTimetable suburb={searchParams?.suburb||''}/><Steps/><ReviewStrip/><Faq items={defaultFaq}/></>}
+export default function P({searchParams}){return <><BookingTimetable suburb={searchParams?.suburb||''}/><Steps/><ReviewStrip/><Faq items={defaultFaq.slice(0,4)}/></>}

@@ -1,0 +1,38 @@
+# Good Driving School
+
+> Automatic driving lessons in Melbourne, based at 377 Russell Street, Melbourne VIC 3000, Australia. Open 24 hours, lessons by appointment. Rated 5.0 from 333 Google reviews.
+
+## Contact
+- Phone / WhatsApp: +61 450 930 285
+- Email: info@gooddrivingschool.com.au
+- Address: 377 Russell Street, Melbourne VIC 3000, AU
+- Website: https://gooddrivingschool.au/
+
+## Prices (AUD, as listed on the website)
+- 1 hour driving lesson: $75
+- 5 hour package: $340
+- 10 hour package: $650
+- 15 hour package: $945
+
+## Key pages
+- [Home](https://gooddrivingschool.au/): Automatic driving lessons in Melbourne CBD
+- [Lessons](https://gooddrivingschool.au/lessons): How lessons work and lesson types
+- [Packages](https://gooddrivingschool.au/packages): Packages and prices
+- [Instructors](https://gooddrivingschool.au/instructors)
+- [Testimonials](https://gooddrivingschool.au/testimonials)
+- [Locations](https://gooddrivingschool.au/locations): Areas covered
+- [Book now](https://gooddrivingschool.au/book-now)
+- [Contact](https://gooddrivingschool.au/contact)
+- [Careers](https://gooddrivingschool.au/careers)
+
+## Suburb pages
+- [Melbourne CBD](https://gooddrivingschool.au/locations/melbourne-cbd)
+- [Carlton](https://gooddrivingschool.au/locations/carlton)
+- [Fitzroy](https://gooddrivingschool.au/locations/fitzroy)
+- [Brunswick](https://gooddrivingschool.au/locations/brunswick)
+- [Richmond](https://gooddrivingschool.au/locations/richmond)
+- [South Yarra](https://gooddrivingschool.au/locations/south-yarra)
+- [Footscray](https://gooddrivingschool.au/locations/footscray)
+- [Preston](https://gooddrivingschool.au/locations/preston)
+- [Coburg](https://gooddrivingschool.au/locations/coburg)
+- [Essendon](https://gooddrivingschool.au/locations/essendon)

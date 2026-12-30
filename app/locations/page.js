@@ -24,7 +24,7 @@ function Col({title,bookLabel,children}){
 
 export default function P(){return <section className="section loc-section"><div className="wrap">
 <h1 className="loc-h1 reveal">Good Driving School in Melbourne and other locations</h1>
-<p className="flex flex-wrap items-center gap-2.5 text-xl"><span className="inline-flex gap-0.5 text-[#ffb400]"><Stars/></span> <b>5.0</b> <span className="text-neutral-500">330 Google reviews</span></p>
+<p className="flex flex-wrap items-center gap-2.5 text-xl"><span className="inline-flex gap-0.5 text-[#ffb400]"><Stars/></span> <b>5.0</b> <span className="text-neutral-500">333 Google reviews</span></p>
 
 <div className="loc-cols">
   <Col title="MELBOURNE CBD" bookLabel="BOOK NOW">
@@ -38,7 +38,7 @@ export default function P(){return <section className="section loc-section"><div
 
 <p className="loc-note reveal"><FaMapMarkerAlt/> Appointment required · <FaWheelchair/> Wheelchair-accessible parking · <FaLaptop/> Online classes available</p>
 
-<img className="mt-9 block h-60 w-full object-cover sm:h-80" src="/images/google/locations-banner.webp" alt="Good Driving School Melbourne CBD"/>
+<img loading="lazy" decoding="async" className="mt-9 block h-60 w-full object-cover sm:h-80" src="/images/google/locations-banner.webp" alt="Good Driving School Melbourne CBD"/>
 
 <figure className="mx-auto mt-9 w-full max-w-4xl">
   <iframe title="Good Driving School, 377 Russell Street, Melbourne, Victoria 3000" loading="lazy"
@@ -53,5 +53,5 @@ export default function P(){return <section className="section loc-section"><div
 
 <h2 id="areas-covered" className="mt-11">Areas Covered</h2>
 <p className="sub reveal">Tap your suburb to start booking — or call <a href="tel:+61450930285" className="font-extrabold text-brand-red">+61 450 930 285</a> if yours isn't listed.</p>
-<div className="area-grid reveal">{areas.map(a=><a key={a} href={'/book-now?suburb='+encodeURIComponent(a)}>{a}</a>)}</div>
-</div><PhotoGallery title="Driving Lessons Around Melbourne" sub="Melbourne CBD, Carlton and nearby suburbs." images={[['/images/google/melbourne-student-1.webp','Driving lessons near Melbourne University'],['/images/google/melbourne-student-2.webp','Driving school student in Carlton'],['/images/google/melbourne-student-3.webp','Driving student in Melbourne'],['/images/google/melbourne-student-4.webp','Good Driving School student in Carlton']]}/><ReviewStrip/><Steps/><Faq items={defaultFaq}/></section>}
+<div className="area-grid reveal"><a href="/locations/melbourne-cbd">Melbourne CBD</a>{areas.map(a=><a key={a} href={['Carlton','Fitzroy','Brunswick','Richmond','South Yarra','Footscray','Preston','Coburg','Essendon'].includes(a)?'/locations/'+a.toLowerCase().replaceAll(' ','-'):'/book-now?suburb='+encodeURIComponent(a)}>{a}</a>)}</div>
+</div><PhotoGallery title="Driving Lessons Around Melbourne" sub="Melbourne CBD, Carlton and nearby suburbs." images={[['/images/google/melbourne-student-1.webp','Driving lessons near Melbourne University'],['/images/google/melbourne-student-2.webp','Driving school student in Carlton'],['/images/google/melbourne-student-3.webp','Driving student in Melbourne'],['/images/google/melbourne-student-4.webp','Good Driving School student in Carlton']]}/><ReviewStrip/><Steps/><Faq items={defaultFaq.slice(0,4)}/></section>}
