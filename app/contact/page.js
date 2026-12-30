@@ -13,4 +13,4 @@ export default function P(){return <><PageHero title="Contact Good Driving Schoo
 <label>Name</label><input required/><label>Email</label><input type="email" required/><label>Phone</label><input required/><label>Suburb</label><input/>
 <label>Subject</label><select><option>General Enquiry</option><option>Automatic Lessons</option><option>Test Day Package</option><option>Gift Vouchers</option><option>Reschedule / Cancel</option></select>
 <label>Enquiry</label><textarea rows="4"></textarea><button className="btn w-full">SEND</button></form>
-</div></div></section><VisitCard/><Steps/><ReviewStrip/><Faq items={defaultFaq.slice(0,4)}/></>}
+</div></div></section><VisitCard/><Steps/><ReviewStrip/><Faq items={defaultFaq} limit={4}/></>}

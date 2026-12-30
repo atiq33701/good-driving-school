@@ -40,9 +40,9 @@ export function Steps(){const s=[['1. Call or WhatsApp','Ring +61 450 930 285 or
  <p className="mt-8 flex flex-wrap justify-center gap-4"><a href="tel:+61450930285" className="rounded bg-brand-red px-6 py-3 font-extrabold uppercase"><FaPhone className="mr-2 inline"/>Call now</a>
  <a href="https://wa.me/61450930285" target="_blank" rel="noreferrer" className="rounded bg-green-600 px-6 py-3 font-extrabold uppercase"><FaWhatsapp className="mr-2 inline"/>WhatsApp</a></p>
 </div></section>}
-export function Faq({items}){return <section className="py-14"><div className="mx-auto max-w-3xl px-5">
+export function Faq({items,limit}){const shown=limit?items.slice(0,limit):items;return <section className="py-14"><div className="mx-auto max-w-3xl px-5">
  <h2 className="text-center font-condensed text-4xl font-extrabold uppercase">Frequently Asked Questions</h2>
- <div className="mt-8 space-y-4">{items.map(([q,a])=><details key={q} className="rounded-xl border-2 border-neutral-200 p-5 open:border-brand-yellow">
+ <div className="mt-8 space-y-4">{shown.map(([q,a])=><details key={q} className="rounded-xl border-2 border-neutral-200 p-5 open:border-brand-yellow">
  <summary className="cursor-pointer font-extrabold">{q}</summary><p className="mt-2 leading-relaxed text-neutral-600">{a}</p></details>)}</div>
 </div></section>}
 export function VisitCard(){return <section className="bg-brand-yellow py-12"><div className="mx-auto grid max-w-6xl gap-6 px-5 text-center md:grid-cols-3">
